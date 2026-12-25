@@ -1,0 +1,13 @@
+﻿工号,姓名,职称,方向,可带MBA,上限,下限,MBA上限,简介,研究方向,招生要求,办公室,邮箱,主页
+T01,张老师,教授,finance,Y,6,2,3,金融工程、资产定价,资产定价、金融工程,要求：修过计量经济学；能读英文文献,格致楼 1210,t01@swufe.edu.cn,https://faculty.example.edu/t01
+T02,王老师,副教授,finance,Y,6,2,3,公司金融、并购,公司金融、并购重组,要求：有实证研究兴趣,格致楼 1211,t02@swufe.edu.cn,https://faculty.example.edu/t02
+T03,李老师,副教授,finance,Y,6,2,3,行为金融,行为金融、投资者情绪,要求：修过计量经济学；能读英文文献,格致楼 1212,t03@swufe.edu.cn,https://faculty.example.edu/t03
+T04,赵老师,讲师,finance,N,6,2,0,金融计量,金融计量、时间序列,要求：有实证研究兴趣,格致楼 1213,t04@swufe.edu.cn,https://faculty.example.edu/t04
+T05,陈老师,讲师,finance,N,6,2,0,金融科技,金融科技、数字支付,要求：修过计量经济学；能读英文文献,格致楼 1214,t05@swufe.edu.cn,https://faculty.example.edu/t05
+T06,刘老师,教授,insurance,Y,6,2,3,精算、风险管理,精算学、寿险定价,要求：有实证研究兴趣,格致楼 1215,t06@swufe.edu.cn,https://faculty.example.edu/t06
+T07,杨老师,副教授,insurance,N,6,2,0,保险法,保险法、保险合同,要求：修过计量经济学；能读英文文献,格致楼 1216,t07@swufe.edu.cn,https://faculty.example.edu/t07
+T08,黄老师,副教授,insurance,N,6,2,0,医疗保险,医疗保险、健康经济,要求：有实证研究兴趣,格致楼 1217,t08@swufe.edu.cn,https://faculty.example.edu/t08
+T09,周老师,讲师,insurance,N,6,2,0,保险精算,非寿险精算,要求：修过计量经济学；能读英文文献,格致楼 1218,t09@swufe.edu.cn,https://faculty.example.edu/t09
+T10,吴老师,讲师,insurance,N,6,2,0,风险管理,风险管理、巨灾保险,要求：有实证研究兴趣,格致楼 1219,t10@swufe.edu.cn,https://faculty.example.edu/t10
+T11,徐老师,教授,finance;insurance,Y,6,2,3,跨领域：金融+保险,金融与保险跨学科,要求：修过计量经济学；能读英文文献,格致楼 1220,t11@swufe.edu.cn,https://faculty.example.edu/t11
+T12,孙老师,副教授,finance;insurance,N,6,2,0,跨领域：保险+金融,保险资金运用、资产负债管理,要求：有实证研究兴趣,格致楼 1221,t12@swufe.edu.cn,https://faculty.example.edu/t12
