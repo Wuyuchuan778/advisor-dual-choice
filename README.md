@@ -90,3 +90,8 @@ set ADMIN_PIN=你的密码
 - Streamlit 1.66
 - pandas / openpyxl
 - SQLite（WAL 模式）
+
+## License
+
+MIT License © 2026 吴语川
+
