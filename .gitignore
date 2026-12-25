@@ -1,0 +1,25 @@
+# 数据库与运行数据（含真实学生信息，不要提交）
+*.db
+*.db-shm
+*.db-wal
+*.db.bak*
+resumes/
+
+# 日志 / 隧道 / 临时文件
+*.log
+*.log.err
+*.err
+__pycache__/
+*.pyc
+.pf
+tunnel*.txt
+public_url.txt
+cf_url.txt
+
+# 可执行文件
+*.exe
+
+# 环境
+.venv/
+venv/
+.env
